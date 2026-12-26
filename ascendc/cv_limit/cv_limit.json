@@ -1,0 +1,6 @@
+{
+  "soc": "Ascend910B3",
+  "cube": 10,
+  "vector": 20,
+  "reason": "20 Cube / 40 Vector topology: 12+12>20 and 24+24>40 prevent 4-lane co-scheduling"
+}
