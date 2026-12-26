@@ -1,0 +1,20 @@
+# build / cmake output
+build/
+build_out/
+out/
+__pycache__/
+*.pyc
+
+# AscendC CPU-debug / build artifacts
+cceprint/
+npuchk/
+*.log
+*.o
+*.so
+*.a
+*.cce
+
+# editor
+.vscode/
+.idea/
+*.swp
